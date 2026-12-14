@@ -27,4 +27,4 @@ Claude skills, agent specs and templates I use to run operations work. Each one 
 
 Drop a skill folder into your Claude skills, adjust the placeholders in brackets, and Claude will load it when the task matches its description.
 
-Built by [Nathalya Santiago](https://github.com/nnathalyasantiago-cmd). Case studies in [ops-portfolio](https://github.com/nnathalyasantiago-cmd/ops-portfolio).
+Built by [Nathalya Santiago](https://github.com/nathalyasantiago). Case studies in [ops-portfolio](https://github.com/nathalyasantiago/ops-portfolio).
